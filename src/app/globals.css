@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #030712;
+  color: #f1f5f9;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* Prose formatting for AI chat responses */
+.prose-dark {
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+.prose-dark h1, .prose-dark h2, .prose-dark h3 {
+  color: #f9fafb;
+  font-weight: 600;
+  margin: 1rem 0 0.5rem;
+}
+.prose-dark p { margin: 0.5rem 0; }
+.prose-dark ul, .prose-dark ol {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+.prose-dark li { margin: 0.25rem 0; }
+.prose-dark strong { color: #f9fafb; font-weight: 600; }
+.prose-dark code {
+  background: #1f2937;
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+  color: #93c5fd;
+}
